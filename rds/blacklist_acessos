@@ -1,5 +1,5 @@
 /log info "Carregar Blacklist de Acessos [10-12-2026] IPV4 address list"
-/ip firewall address-list remove [/ip firewall address-list find list=IP_BLACKLIST]
+/ip firewall address-list remove [/ip firewall address-list find where list="IP_BLACKLIST" and dynamic]
 /ip firewall address-list
 :do { add address=179.151.25.255/32 list=IP_BLACKLIST dynamic=yes timeout=31d00:00:00 } on-error={}
 :do { add address=179.176.110.152/32 list=IP_BLACKLIST dynamic=yes timeout=31d00:00:00 } on-error={}
@@ -11,4 +11,5 @@
 :do { add address=177.66.30.23/32 list=IP_BLACKLIST dynamic=yes timeout=31d00:00:00 } on-error={}
 :do { add address=177.221.199.116/32 list=IP_BLACKLIST dynamic=yes timeout=31d00:00:00 } on-error={}
 :do { add address=138.117.37.186/32 list=IP_BLACKLIST dynamic=yes timeout=31d00:00:00 } on-error={}
+:do { add address=189.56.129.67/32 list=IP_BLACKLIST dynamic=yes timeout=31d00:00:00 } on-error={}
 }
