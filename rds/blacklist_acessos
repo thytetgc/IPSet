@@ -1,6 +1,18 @@
 /log info "Carregar Blacklist de Acessos [10-12-2026] IPV4 address list"
-/ip firewall address-list remove [/ip firewall address-list find where list="IP_BLACKLIST" and dynamic]
+/ip firewall address-list remove [/ip firewall address-list find list=IP_BLACKLIST]
 /ip firewall address-list
+:do { add address=45.227.254.0/24 list=IP_BLACKLIST dynamic=yes timeout=31d00:00:00 } on-error={}
+:do { add address=109.107.166.76/32 list=IP_BLACKLIST dynamic=yes timeout=31d00:00:00 } on-error={}
+:do { add address=80.66.88.0/24 list=IP_BLACKLIST dynamic=yes timeout=31d00:00:00 } on-error={}
+:do { add address=87.251.64.0/24 list=IP_BLACKLIST dynamic=yes timeout=31d00:00:00 } on-error={}
+:do { add address=45.7.13.91/32 list=IP_BLACKLIST dynamic=yes timeout=31d00:00:00 } on-error={}
+:do { add address=201.35.48.43/32 list=IP_BLACKLIST dynamic=yes timeout=31d00:00:00 } on-error={}
+:do { add address=170.254.87.2/32 list=IP_BLACKLIST dynamic=yes timeout=31d00:00:00 } on-error={}
+:do { add address=194.165.16.0/24 list=IP_BLACKLIST dynamic=yes timeout=31d00:00:00 } on-error={}
+:do { add address=94.232.45.71/32 list=IP_BLACKLIST dynamic=yes timeout=31d00:00:00 } on-error={}
+:do { add address=103.133.109.6/32 list=IP_BLACKLIST dynamic=yes timeout=31d00:00:00 } on-error={}
+:do { add address=103.133.105.180/32 list=IP_BLACKLIST dynamic=yes timeout=31d00:00:00 } on-error={}
+:do { add address=103.138.108.140/32 list=IP_BLACKLIST dynamic=yes timeout=31d00:00:00 } on-error={}
 :do { add address=179.151.25.255/32 list=IP_BLACKLIST dynamic=yes timeout=31d00:00:00 } on-error={}
 :do { add address=179.176.110.152/32 list=IP_BLACKLIST dynamic=yes timeout=31d00:00:00 } on-error={}
 :do { add address=179.176.104.81/32 list=IP_BLACKLIST dynamic=yes timeout=31d00:00:00 } on-error={}
