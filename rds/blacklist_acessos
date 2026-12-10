@@ -1,5 +1,14 @@
 /log info "Carregar Blacklist de Acessos [10-12-2026] IPV4 address list"
 /ip firewall address-list remove [/ip firewall address-list find list=blacklist_acessos]
 /ip firewall address-list
-:do { add address=179.151.25.255/32 list=RDS dynamic=yes timeout=31d00:00:00 } on-error={}
+:do { add address=179.151.25.255 list=blacklist_acessos dynamic=yes timeout=31d00:00:00 } on-error={}
+:do { add address=179.176.110.152 list=blacklist_acessos dynamic=yes timeout=31d00:00:00 } on-error={}
+:do { add address=179.176.104.81 list=blacklist_acessos dynamic=yes timeout=31d00:00:00 } on-error={}
+:do { add address=200.146.119.69 list=blacklist_acessos dynamic=yes timeout=31d00:00:00 } on-error={}
+:do { add address=187.111.18.234 list=blacklist_acessos dynamic=yes timeout=31d00:00:00 } on-error={}
+:do { add address=186.248.143.10 list=blacklist_acessos dynamic=yes timeout=31d00:00:00 } on-error={}
+:do { add address=201.71.138.38 list=blacklist_acessos dynamic=yes timeout=31d00:00:00 } on-error={}
+:do { add address=177.66.30.23 list=blacklist_acessos dynamic=yes timeout=31d00:00:00 } on-error={}
+:do { add address=177.221.199.116 list=blacklist_acessos dynamic=yes timeout=31d00:00:00 } on-error={}
+:do { add address=138.117.37.186 list=blacklist_acessos dynamic=yes timeout=31d00:00:00 } on-error={}
 }
