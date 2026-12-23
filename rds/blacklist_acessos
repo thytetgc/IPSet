@@ -24,4 +24,6 @@
 :do { add address=177.221.199.116/32 list=IP_BLACKLIST dynamic=yes timeout=31d00:00:00 } on-error={}
 :do { add address=138.117.37.186/32 list=IP_BLACKLIST dynamic=yes timeout=31d00:00:00 } on-error={}
 :do { add address=189.56.129.67/32 list=IP_BLACKLIST dynamic=yes timeout=31d00:00:00 } on-error={}
+:do { add address=177.124.3.44/32 list=IP_BLACKLIST dynamic=yes timeout=31d00:00:00 } on-error={}
+:do { add address=179.217.104.144/32 list=IP_BLACKLIST dynamic=yes timeout=31d00:00:00 } on-error={}
 }
